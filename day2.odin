@@ -3,6 +3,7 @@ import "core:strings"
 import "core:os"
 import "core:fmt"
 
+@(rodata)
 waypoints: string = "roygbv"
 
 mapping :: proc(w : rune) -> i64 {
