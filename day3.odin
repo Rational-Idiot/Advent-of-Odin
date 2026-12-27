@@ -21,7 +21,9 @@ main :: proc() {
     for j := 0; j < n; j += 1 {
       if grid[i][j] == '#' {
         for k := 1; j + k < n && i + k < n; k += 1 {
-          if grid[i][j + k] == '#' && grid[i + k][j] == '#' && grid[i + k][j + k] == '#' {
+          if grid[i][j + k] == '#' &&
+             grid[i + k][j] == '#' && 
+             grid[i + k][j + k] == '#' {
             ans1 += 1
           }
         }
