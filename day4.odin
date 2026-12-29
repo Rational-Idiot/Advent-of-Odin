@@ -19,7 +19,7 @@ fits :: proc(code: string, size: int) -> bool{
 }
 
 main :: proc() {
-  data, err := os.read_entire_file_from_path("day4-input.txt", context.allocator);
+  data, err := os.read_entire_file_from_path("input/day4.txt", context.allocator);
   if err != nil  {
       fmt.eprintln(err)
   } 

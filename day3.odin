@@ -4,7 +4,7 @@ import "core:fmt"
 import "core:os"
 
 main :: proc() {
-  sqaure, err := os.read_entire_file_from_path("day3-input.txt", context.allocator)
+  sqaure, err := os.read_entire_file_from_path("input/day3.txt", context.allocator)
   if err != nil {
     fmt.eprintln("Cannot read file - ", err)
     return

@@ -28,7 +28,7 @@ mapping :: proc(w : rune) -> i64 {
 main :: proc() {
   cur : rune = 'r'
   
-  program, err := os.read_entire_file_from_path("day2-input.txt", context.allocator)
+  program, err := os.read_entire_file_from_path("input/day2.txt", context.allocator)
   if err != nil {
     fmt.eprintln("Cannot read file - ", err)
     return

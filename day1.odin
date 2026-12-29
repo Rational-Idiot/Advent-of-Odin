@@ -10,7 +10,7 @@ entry :: struct {
 }
 
 main :: proc() {
-  data, err := os.read_entire_file_from_path("day1-input.txt", context.allocator);
+  data, err := os.read_entire_file_from_path("input/day1.txt", context.allocator);
   if err != nil  {
     fmt.eprintln(err)
   } 
